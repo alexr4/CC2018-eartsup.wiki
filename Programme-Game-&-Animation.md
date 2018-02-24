@@ -29,3 +29,5 @@ Le creative coding étant une programmation creative et expressive le programme 
 # Programme détaillé
 Game| Animation | 
 ---------- | ----------- |
+|**Introduction : Le cours, son objectif, ses outils**<br>Introduction à GitHub<br>Introduction à Atom<br>Le Webserver local<br>|**Introduction : Le cours, son objectif, ses outils**<br>Introduction à GitHub<br>Introduction à Atom<br>Le Webserver local<br>|
+|**Introduction au DOM & CSS**<br>Le DOM (Document Object Model)<br>HTML (head, body, tag...)<br>Première page HTML<br>La feuille de style CSS<br>Premier style css| **Introduction au DOM & CSS**<br>Le DOM (Document Object Model)<br>HTML (head, body, tag...)<br>Première page HTML<br>La feuille de style CSS<br>Premier style css| 
