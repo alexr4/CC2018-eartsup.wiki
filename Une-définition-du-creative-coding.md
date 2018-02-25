@@ -3,3 +3,5 @@ Le « creative coding » est une branche de la programmation dont le but est la 
 — https://en.wikipedia.org/wiki/Creative_coding
 
 Cette discipline, extrêmement large, regroupe un large spectre de métier allant de l’architecture aux jeux vidéo en passant par l’animation. 
+
+![](https://www.arivaux.com/prototype/codevember2017/2017_showreel.gif)
