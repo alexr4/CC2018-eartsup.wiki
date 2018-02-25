@@ -13,7 +13,7 @@ Tous manquements à ces règles de savoir-vivre pourront être sanctionnés de m
 L’apprentissage de la programmation, qu’elle soit fonctionnelle ou créative, nécessite une grande attention. Il n’est pas rare de voir son projet ne pas fonctionner alors qu’il nous semble avoir suivi « à la lettre » les instructions. Apprendre c’est aussi savoir chercher, trouver et apprendre de ces erreurs. Quand un programme ne fonctionne pas, l’erreur se situe généralement entre la chaise et l’ordinateur. Il est donc important de savoir chercher et identifier ses erreurs.
 
 ## Chercher ses erreurs
-Avant de signaler un classique « ça ne marche pas » il est indispensable de suivre ces quelques règles afin de chercher et trouver son erreur. Pour cela rendez-vous dans la section [_Debugger son programme_](#)
+Avant de signaler un classique « ça ne marche pas » il est indispensable de suivre ces quelques règles afin de chercher et trouver son erreur. Pour cela rendez-vous dans la section [_Debugger son programme_](https://github.com/alexr4/CC2018-eartsup/wiki/Debugger-son-programme)
 
 ## Demander de l'aide
 Face à un problème, si la recherche par soi-même n’a rien donnée, il ne faut pas hésiter à demander de l’aide aux enseignants ainsi qu’aux autres étudiants. En attendant leurs réponses en direct, par mail ou par teams il est également possible de chercher de l’aide en ligne. Le creative coding, le jeu vidéo et le domaine de la programmation regorge de communautés prêtes à s’entre-aider. Pour cela il suffit :
@@ -27,7 +27,7 @@ Face à un problème, si la recherche par soi-même n’a rien donnée, il ne fa
 ## Apprendre à apprendre
 Comme toute discipline, le creative coding nécessite d’explorer par soit même de nombreuses solutions et expériences graphiques et/ou interactive. Ainsi pour chaque exercice il est nécessaire d’effectuer des recherches en amont du projet tant sur la partie visuelle que technique. Une fois encore, internet regorge de sites de références, d’aides ou d’apprentissage permettant de poursuivre son apprentissage de manière personnelle.
 
-Le wiki du cours dispose également d’une section [_références_](#) listant différents sites de références graphique et/ou technique quelques soit le domaine du jeu vidéo ou de l’animation.
+Le wiki du cours dispose également d’une section [_références_](https://github.com/alexr4/CC2018-eartsup/wiki/R%C3%A9f%C3%A9rences) listant différents sites de références graphique et/ou technique quelques soit le domaine du jeu vidéo ou de l’animation.
 
 
 
