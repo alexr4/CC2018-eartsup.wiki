@@ -9,5 +9,5 @@ L'école a mis en place la plateforme office 365 afin que chaque étudiant puiss
 ## OneDrive
 Les étudiants peuvent à tout moment retrouver l’ensemble des document administratif afférent à la matière (notation, planning...) via le dossier du cours présent sur la OneDrive et partagé avec le groupe Teams bachelor mise en palce par l'école.
 
-##Teams
-Chaque étudiant peut également partager une information ou une question à l’ensemble de la classe et du corps enseignant via l’utilisation du groupe Teams mis en place en début d’année ou par mail. Les contacts des enseignants sont à retrouver dans la section
+## Teams
+Chaque étudiant peut également partager une information ou une question à l’ensemble de la classe et du corps enseignant via l’utilisation du groupe Teams mis en place en début d’année ou par mail. Les contacts des enseignants sont à retrouver dans la section [_L’équipe enseignante et contact_](https://github.com/alexr4/CC2018-eartsup/wiki/L%E2%80%99%C3%A9quipe-enseignante-et-contact)
