@@ -95,3 +95,34 @@ function isEven(number_){
 }
 ```
 ![Console de chrome affichant un log](https://www.arivaux.com/prototype/codevember2017/ConsoleLog_1.png)
+
+## Chercher de l'aide
+Si malgré tous ces recherches et essais vous n'arrivez pas à débugger votre programme vous pouvez également vous tourner vers de nombreux site où trouvez de l'aide. Pour ce faire vous pouvez : 
+* Faire une recherche du message d'erreur sur Google. Il y a de grande chance que vous ne soyez pas le seul à avoir ce problème.
+* Chercher sur les forum/plateformes dédiées aux librairies ou developpement telle que : 
+* * Le forum processing/p5js : https://forum.processing.org/two/
+* * La plateforme communautaire de developpement : Stack Overflow : https://stackoverflow.com/
+* * La plateforme communautaire de developpement de jeux Unity3D : https://forum.unity.com/
+* * La plateforme communautaire de developpement Game Stack : https://gamedev.stackexchange.com/
+* * La plateforme communautaire de developpement Codepen : https://codepen.io/
+* * Le guide javascript de MDN (Mozillan Developer Network) : https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide
+* * La référence Javascript par MDN : https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference
+
+Vous pouvez également demander de l'aide auprès des autres étudiants de la classe ou de vos enseignants directement.
+
+## Toujours pas de piste : Ouvrir une "issue" sur le GitHub du cours
+Si après tous vos tests vous n'arrivez toujours pas à trouver la solution à votre erreur vous pouvez ouvrir une issue sur le repository du cours. Pour cela suivez les étapes suivante : 
+* Rendez-vous sur la section [_issues_](https://github.com/alexr4/CC2018-eartsup/issues) du cours
+* Cherchez parmi les issues présente si quelqu'un n'a pas déjà eu le même problème.
+* * Si oui; vérifier s'il y l'issue est fermé
+* * * Si oui; suivez les réponses indiqués
+* * * Si non; ajouter une commentaire à l'issue en cours en remontant vos problèmes.
+* * Si non; ouvrez une issue
+
+### Ouvrir une issue
+Pour ouvrir une issues; cliquez sur **new issue**.
+* Sur la colonne de droite sélectionnez : 
+* * **Assignees** : la personne à assigner en aide sur votre problème (enseignants, étudiants)
+* * **Label** : Type d'issue (bug, demande d'aides...)
+* Suivez la nomenclature de l'issue en répondant aux questions posez dans la description de votre issue
+* Soumettez votre problème en cliquant sur **Submit new Issue**
