@@ -9,7 +9,7 @@ Afin d’assurer une cohérence graphique entre les rendus des étudiants des ba
 En plus de permettre un respect certains des contraintes de formats, ces nomenclatures permettront également à l’école et à l’étudiant de présenter les travaux réalisés en cours en suivant une cohérence de format rendant ainsi son exploitation plus praticable.
 
 _Wireframe de la nomenclature des exercices_
-![Wireframe de la nomenclature des exercices](https://www.arivaux.com/prototype/codevember2017/CC2018_nomenclatureArtboard%201.jpg)
+![Wireframe de la nomenclature des exercices](https://www.arivaux.com/preprod/cc-2018/CC2018_nomenclatureArtboard%201.jpg)
 
 _Maquette de la nomenclature des exercices_
-![maquette de la nomenclature des exercices](https://www.arivaux.com/prototype/codevember2017/CC2018_nomenclatureArtboard%201%20copy.jpg)
+![maquette de la nomenclature des exercices](https://www.arivaux.com/preprod/cc-2018/CC2018_nomenclatureArtboard%201%20copy.jpg)
