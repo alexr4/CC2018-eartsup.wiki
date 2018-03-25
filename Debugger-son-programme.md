@@ -66,7 +66,7 @@ Pour debugger votre programme vous devez utiliser la console de votre navigateur
 
 La console du navigateur permet d'afficher l'ensemble des **logs** de votre programme ainsi que les erreurs. La lecture de celle-ci vous permet de cibler une erreur ainsi que la ligne où celle-ci se produit dans votre programme.
 
-![Console de chrome présentant une erreur](https://www.arivaux.com/prototype/codevember2017/ConsoleLog_0.png)
+![Console de chrome présentant une erreur](https://www.arivaux.com/preprod/cc-2018/codevember2017/ConsoleLog_0.png)
 
 L'exemple ci-dessus présente la console de chrome indiquant une erreur. L'erreur reportée est la suivante : 
 ```
@@ -94,7 +94,7 @@ function isEven(number_){
   }
 }
 ```
-![Console de chrome affichant un log](https://www.arivaux.com/prototype/codevember2017/ConsoleLog_1.png)
+![Console de chrome affichant un log](https://www.arivaux.com/preprod/cc-2018/codevember2017/ConsoleLog_1.png)
 
 ## Chercher de l'aide
 Si malgré tous ces recherches et essais vous n'arrivez pas à débugger votre programme vous pouvez également vous tourner vers de nombreux site où trouvez de l'aide. Pour ce faire vous pouvez : 
