@@ -6,9 +6,9 @@ Nos métiers sont en constante mutation également, il y encore quelques années
 
 Il est alors indispensable pour le motion designer et animateur en devenir de maîtriser ces nouvelles méthodes d’animation temps réel impliquant la programmation afin de s’affranchir des limites imposées par l’outil et s’imposer sur le marché du travail.
 
-![Material Design par Google](https://www.arivaux.com/prototype/codevember2017/MaterialDesign.gif)
+![Material Design par Google](https://www.arivaux.com/preprod/cc-2018/MaterialDesign.gif)
 
 
 Le monde des jeux vidéo n’est pas en reste. Il est sans doute même le premier impliqué dans l’univers du temps réel et a permis de nombreuse révolution tant graphique que technique. Si depuis quelques années nous observons la monté en puissance des jeux sur mobile (à tel point qu’un Ubisoft dispose de son propre studio mobile), l’arrivée de la réalité mixte (VR, AR, MR) offre là aussi de nouvelles possibilités. La montée en puissance des technologies web offre également de nombreux atouts aux jeux vidéo permettant une portabilité et accessibilité quasi immédiate. Là aussi la connaissance de l’outil n’est rien sans la connaissance des méthodes et algorithmes. Faut-il connaitre toute la documentation d’Unity3D alors que celle-ci change régulièrement ? Il est davantage primordial de connaitre les fondamentaux de la programmation et algorithmes qui existe aujourd’hui quelques soit le langage. Lorsqu’il s’agit de faire se déplacer une flotte d’étourneaux en web ou sur Unreal Engine la méthodologie et l’algorithmique restent les mêmes et les fondamentaux de [Craig Reynolds](https://www.red3d.com/cwr/boids/) présentés à Siggraph en 86 sont toujours là. De Reynolds à [Ken Perlin](https://fr.wikipedia.org/wiki/Ken_Perlin), les algorithmes visuels sont présents dans chacun de nos outils et il appartient au designer de savoir les mettre en place afin de manipuler, recréer, déformer ou en inventer de nouveaux.
 
-![Comportement de flocking combiné à l'attraction par un torus](https://www.arivaux.com/prototype/codevember2017/2017_showreel_1.gif)
+![Comportement de flocking combiné à l'attraction par un torus](https://www.arivaux.com/preprod/cc-2018/2017_showreel_1.gif)
