@@ -22,4 +22,3 @@ Ce wiki regroupe l'ensemble des documents et ressources nécessaire pour le cour
 ### Divers
 * [_Debugger son programme_](https://github.com/alexr4/CC2018-eartsup/wiki/Debugger-son-programme)
 * [_Références_](https://github.com/alexr4/CC2018-eartsup/wiki/R%C3%A9f%C3%A9rences) (à venir)
-* [_Inspirations_](https://github.com/alexr4/CC2018-eartsup/wiki/Inspirations) (à venir)
